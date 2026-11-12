@@ -336,7 +336,7 @@ export const PUBS: Pub[] = [
     type: "Conference",
     lines: ["vu"],
     pdf: "https://sol.sbc.org.br/index.php/eniac/article/view/46816/46573",
-    doi: null,
+    doi: "https://doi.org/10.5753/eniac.2026.30034",
     code: null,
   },
   {
